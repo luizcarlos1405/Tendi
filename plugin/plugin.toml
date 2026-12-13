@@ -15,7 +15,7 @@
 id = "luiz/dictation"
 name = "Dictation"
 version = "1.1.0"
-plugin_api = 30 # the newest this Noctalia build supports
+plugin_api = 30 # the oldest API level it needs (Noctalia 5.7.0 supports up to 60)
 author = "luiz"
 license = "MIT"
 dependencies = []
